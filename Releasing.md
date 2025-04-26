@@ -1,8 +1,7 @@
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Change artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew clean build publish closeSonatypeStagingRepository`
-- [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
+- [ ] Execute `./gradlew --no-build-cache clean publishAggregationToCentralPortal -PmavenCentralPublishingType=AUTOMATIC`
 - [ ] Tag current commit
 - [ ] Change version in `gradle.properties` to new development version
 - [ ] Push to GitHub
