@@ -1,7 +1,7 @@
 - [ ] Change `version` in `gradle.properties` to the version about to be released
-- [ ] Change artifact versions in README.MD
+- [ ] Change artifact versions in `README.adoc`
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew --no-build-cache clean publishAggregationToCentralPortal -PmavenCentralPublishingType=AUTOMATIC`
+- [ ] Execute `./gradlew --no-build-cache --no-isolated-projects --no-configuration-cache clean publishAggregationToCentralPortal -PmavenCentralPublishingType=AUTOMATIC`
 - [ ] Tag current commit
 - [ ] Change version in `gradle.properties` to new development version
 - [ ] Push to GitHub
